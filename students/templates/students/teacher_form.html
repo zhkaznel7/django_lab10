@@ -1,0 +1,13 @@
+{% extends "students/base.html" %}
+{% block title %}{% if editing %}Оқытушыны өңдеу{% else %}Оқытушы қосу{% endif %}{% endblock %}
+{% block content %}
+<h1>{% if editing %}Оқытушыны өңдеу{% else %}Оқытушы қосу{% endif %}</h1>
+<form method="post">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <div class="actions">
+        <button class="button" type="submit">Сақтау</button>
+        <a href="{% url 'teacher_list' %}">Артқа қайту</a>
+    </div>
+</form>
+{% endblock %}

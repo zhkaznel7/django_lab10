@@ -1,0 +1,13 @@
+{% extends "students/base.html" %}
+{% block title %}Оқытушыны жою{% endblock %}
+{% block content %}
+<h1>Оқытушыны жою</h1>
+<p>«{{ record }}» жазбасын жоюды растайсыз ба?</p>
+<form method="post">
+    {% csrf_token %}
+    <div class="actions">
+        <button class="button danger" type="submit">Жою</button>
+        <a href="{% url 'teacher_list' %}">Артқа қайту</a>
+    </div>
+</form>
+{% endblock %}

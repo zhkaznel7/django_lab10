@@ -1,0 +1,33 @@
+{% extends "students/base.html" %}
+{% block title %}Студенттер{% endblock %}
+{% block student_current %}aria-current="page"{% endblock %}
+{% block content %}
+<section aria-labelledby="directory-heading">
+    <div class="directory-banner">
+        <h1 id="directory-heading">Студенттер</h1>
+        <a class="button" href="{% url 'student_add' %}">Студент қосу</a>
+    </div>
+    {% if records %}
+        <ul class="directory-grid">
+            {% for record in records %}
+                <li class="directory-card">
+                    <div class="directory-identity">
+                        <span class="directory-initial" aria-hidden="true">{{ record.name|first|upper }}</span>
+                        <h2>{{ record.name }}</h2>
+                    </div>
+                    <dl class="directory-details">
+                        <div><dt>Тобы</dt><dd>{{ record.group }}</dd></div>
+                        <div><dt>Жасы</dt><dd>{{ record.age }}</dd></div>
+                    </dl>
+                    <div class="actions directory-actions">
+                        <a href="{% url 'student_edit' record.pk %}" aria-label="{{ record.name }} — өңдеу">Өңдеу</a>
+                        <a href="{% url 'student_delete' record.pk %}" aria-label="{{ record.name }} — жою">Жою</a>
+                    </div>
+                </li>
+            {% endfor %}
+        </ul>
+    {% else %}
+        <p class="directory-card">Студенттер тізімі бос.</p>
+    {% endif %}
+</section>
+{% endblock %}

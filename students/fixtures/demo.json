@@ -1,0 +1,74 @@
+[
+  {
+    "model": "students.student",
+    "pk": 1,
+    "fields": {
+      "name": "Айдана Сәрсенова",
+      "group": "ИТ-21",
+      "age": 19
+    }
+  },
+  {
+    "model": "students.student",
+    "pk": 2,
+    "fields": {
+      "name": "Әлихан Жұмабеков",
+      "group": "ИТ-21",
+      "age": 20
+    }
+  },
+  {
+    "model": "students.student",
+    "pk": 3,
+    "fields": {
+      "name": "Мадина Қасымова",
+      "group": "ИТ-22",
+      "age": 18
+    }
+  },
+  {
+    "model": "students.student",
+    "pk": 4,
+    "fields": {
+      "name": "Данияр Нұрланов",
+      "group": "ИТ-22",
+      "age": 21
+    }
+  },
+  {
+    "model": "students.student",
+    "pk": 5,
+    "fields": {
+      "name": "Аружан Әбілова",
+      "group": "ИТ-23",
+      "age": 19
+    }
+  },
+  {
+    "model": "students.teacher",
+    "pk": 1,
+    "fields": {
+      "full_name": "Назгүл Ермекова",
+      "subject": "Бағдарламалау",
+      "experience": 11
+    }
+  },
+  {
+    "model": "students.teacher",
+    "pk": 2,
+    "fields": {
+      "full_name": "Талғат Сейітов",
+      "subject": "Математика",
+      "experience": 9
+    }
+  },
+  {
+    "model": "students.teacher",
+    "pk": 3,
+    "fields": {
+      "full_name": "Меруерт Омарова",
+      "subject": "Физика",
+      "experience": 14
+    }
+  }
+]
